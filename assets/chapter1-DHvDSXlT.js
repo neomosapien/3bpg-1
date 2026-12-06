@@ -53,11 +53,18 @@ import{S as Dt,B as q,M as z,a as Ue,P as W,b as c,c as _,G as ua,d as pa,e as _
       <button class="help-tab" data-tab="private" role="tab" aria-selected="false">私人备注</button>
       <button class="help-tab" data-tab="terms" role="tab" aria-selected="false">术语</button>
       <button class="help-tab" data-tab="endings" role="tab" aria-selected="false">结局</button>
+      <button class="help-tab" data-tab="controls" role="tab" aria-selected="false">操作</button>
     </div>
     <div class="help-pane" data-pane="public"><dl>${s}</dl></div>
     <div class="help-pane hidden" data-pane="private"><dl>${i}</dl></div>
     <div class="help-pane hidden" data-pane="terms">${l}</div>
     <div class="help-pane hidden" data-pane="endings">${h}</div>
+    <div class="help-pane hidden" data-pane="controls">
+      <div class="help-term"><b>推进 / 选择</b><p>点击文字或按空格 / 回车推进；有选项时按数字键 1–9，或直接点击选项。打字过程中点击文字会先补全整句。</p></div>
+      <div class="help-term"><b>记录 / 术语</b><p>按 L 或右上角“记录”打开公开记录、私人备注、术语、结局图鉴与操作说明。</p></div>
+      <div class="help-term"><b>设置 / 声音</b><p>Esc 或右上角“设置”打开画质、音量、字号、朗读、动态效果与存档；右上角“声音”可快速静音。</p></div>
+      <div class="help-term"><b>触屏</b><p>点击选项即可；所有按钮与滑杆支持触屏。横屏时对话框可滚动。</p></div>
+    </div>
     <div class="help-close"><button class="btn primary" data-close>返回</button></div>
   </div>`,o.setAttribute("role","dialog"),o.setAttribute("aria-modal","true"),document.getElementById("app").appendChild(o),(k=o.querySelector("[data-close]"))==null||k.focus();const u=[...o.querySelectorAll("[data-tab]")],v=g=>{u.forEach(d=>{d.classList.toggle("on",d===g),d.setAttribute("aria-selected",d===g?"true":"false")}),o.querySelectorAll("[data-pane]").forEach(d=>d.classList.toggle("hidden",d.dataset.pane!==g.dataset.tab))};u.forEach((g,d)=>{g.addEventListener("click",()=>v(g)),g.addEventListener("keydown",m=>{if(m.code!=="ArrowLeft"&&m.code!=="ArrowRight")return;m.preventDefault();const S=u[(d+(m.code==="ArrowRight"?1:u.length-1))%u.length];S.focus(),v(S)})});const x=()=>{o.remove()};o.querySelector("[data-close]").addEventListener("click",x),o.addEventListener("click",g=>{g.target===o&&x()})}function ht({onClose:e,canSave:a}={}){var u,v,x,w,k,g,d;if(document.querySelector(".settings-wrap"))return;xe();try{(u=window.speechSynthesis)==null||u.cancel()}catch{}const t=document.createElement("div");t.className="settings-wrap";const o=localStorage.getItem("sb_quality")||((x=(v=window.matchMedia)==null?void 0:v.call(window,"(pointer: coarse)"))!=null&&x.matches?"standard":"high"),s=localStorage.getItem("sb_text_size")||"normal",i=localStorage.getItem("sb_ch1_motion"),l=i===null?!((k=(w=window.matchMedia)==null?void 0:w.call(window,"(prefers-reduced-motion: reduce)"))!=null&&k.matches):i==="1";t.innerHTML=`
     <div class="settings-card">
