@@ -4732,7 +4732,7 @@ void main() {
         c = c * 0.982 + vec3(0.005, 0.007, 0.009);
         float g = (hash(vUv * uRes + uTime) - 0.5) * 0.013;
         gl_FragColor = vec4(max(c + g, 0.0), 1.0);
-      }`});return p.addPass(E),p.addPass(new gx),{render(){E.uniforms.uTime.value=performance.now()*.001,p.render()},setSize(M,y){p.setSize(M,y),_.setSize(M,y),g&&g.setSize(M,y),v&&v.setSize(M,y),m.setSize(M,y),E.uniforms.uRes.value.set(M,y)},dispose(){p.dispose()}}}/*!
+      }`});return p.addPass(E),p.addPass(new gx),{render(){E.uniforms.uTime.value=performance.now()*.001,p.render()},setFocus(M){var y,F;g&&((F=(y=g.materialBokeh)==null?void 0:y.uniforms)!=null&&F.focus)&&(g.materialBokeh.uniforms.focus.value=Math.max(.1,M))},setSize(M,y){p.setSize(M,y),_.setSize(M,y),g&&g.setSize(M,y),v&&v.setSize(M,y),m.setSize(M,y),E.uniforms.uRes.value.set(M,y)},dispose(){p.dispose()}}}/*!
 fflate - fast JavaScript compression/decompression
 <https://101arrowz.github.io/fflate>
 Licensed under MIT. https://github.com/101arrowz/fflate/blob/master/LICENSE
