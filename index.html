@@ -4,65 +4,32 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#05090b" />
+    <meta name="description" content="《三体》同人互动叙事试玩：九章，四十种结局。" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2305090b'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23d3a05f' stroke-width='2'/%3E%3C/svg%3E" />
-    <title>三体·局中人 — 第三章 第四班以前</title>
-    <script type="module" crossorigin src="./assets/main-_B1eShYa.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/asset-DTxO4lOA.js">
-    <link rel="stylesheet" crossorigin href="./assets/asset-njl-IxnG.css">
+    <title>三体·局中人</title>
+    <script type="module" crossorigin src="./assets/main-aL-Jqhyx.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="./assets/progress-Be3oUF6c.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-BK3QsvZL.css">
   </head>
-  <body>
-    <div id="app">
-      <div id="stage" aria-hidden="true"></div>
-      <div id="grade"></div>
-      <div id="grain"></div>
-
-      <div id="ui">
-        <header id="hud" class="hidden">
-          <div class="hud-left">
-            <span class="hud-kicker">危机纪元 12 年 · 浮坞七号</span>
-            <span id="chapter-label" class="hud-title">第四班以前</span>
-          </div>
-          <div class="hud-right">
-            <span id="clock" class="hud-clock">距天亮 04:00</span>
-            <span class="hud-rule"></span>
-            <span id="public-count" class="hud-count">公开记录 0</span>
-            <button id="help-btn" class="hud-btn" type="button">规则</button>
-            <button id="settings-btn" class="hud-btn" type="button">设置</button>
-            <button id="mute-btn" class="hud-btn" type="button">声音 开</button>
-          </div>
-        </header>
-
-        <div id="objective" class="hidden" aria-live="polite"></div>
-        <div id="narrative" class="hidden" aria-live="polite"></div>
-        <div id="panel"></div>
-        <div id="toast" class="hidden" role="status" aria-live="polite"></div>
-        <div id="sr-live" class="sr-only" aria-live="polite"></div>
-      </div>
-
-      <div id="weather"></div>
-      <div id="letterbox"><i></i><i></i></div>
-      <div id="fade"></div>
-      <div id="title-screen" class="screen">
-        <div class="title-inner">
-          <div class="title-mark">三体 · 局中人</div>
-          <h1>第四班以前</h1>
-          <div class="title-flourish"><i></i><b></b><i></i></div>
-          <div class="title-seal">空自<br />试验令</div>
-          <p class="title-sub">第三章 · 空自试验令 · 约 60–90 分钟</p>
-          <p class="title-copy">
-            危机纪元十二年，天亮前还有四个班次。<br />
-            你有一艘还没离开过岸的试验船、<br />
-            六个可以动的开关，<br />
-            和一份谁都能查阅的公开记录。
-          </p>
-          <button id="start-btn" class="btn primary">开始值班</button>
-          <button id="continue-btn" class="btn hidden" style="margin-left:10px">继续值班</button>
-          <button id="title-settings-btn" class="btn ghost" style="margin-left:10px">设置</button>
-          <a class="ch-link" href="./chapter2.html">第二章 · 谁在另一端 →</a><br /><a class="ch-link" href="./chapter1.html">第一章 · 浸泡 →</a>
-          <p id="title-loading" class="title-loading" aria-live="polite">正在装载场景与贴图…</p>
-          <p class="title-foot">同人试玩 · 基于刘慈欣《三体》 · 无商业用途<br /><span style="opacity:.65">内容提示：灾难、死亡、政治压迫、儿童处境</span></p>
-        </div>
-      </div>
-    </div>
+  <body class="hub">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div id="vignette" aria-hidden="true"></div>
+    <main id="hub">
+      <header class="hub-head">
+        <div class="hub-mark">同人互动叙事 · 九章全本</div>
+        <h1 class="hub-title"><span>三体</span><i></i><span>局中人</span></h1>
+        <p class="hub-promise">你亲手让不可能的现象变得可理解；<br />你在公开记录与私下意图之间做选择，<br />并承担别人替你做的决定。</p>
+      </header>
+      <nav id="chapters" class="chapters" aria-label="章节"></nav>
+      <p id="hub-hint" class="hub-hint"></p>
+      <footer class="hub-foot">
+        <button id="about-btn" class="link-btn" type="button">关于与致谢</button>
+        <span aria-hidden="true">·</span>
+        <button id="reset-btn" class="link-btn" type="button">清除全部进度</button>
+        <p class="hub-legal">同人试玩 · 基于刘慈欣《三体》 · 非商业用途<br />内容提示：灾难、死亡、政治压迫、监听、儿童处境</p>
+      </footer>
+    </main>
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
   </body>
 </html>
