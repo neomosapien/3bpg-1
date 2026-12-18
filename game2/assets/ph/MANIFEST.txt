@@ -1,0 +1,114 @@
+Barrel_01	model	Jorge Camacho
+WoodenChair_01	model	Jake Mobley
+anti_skid_tiles	texture	Amal Kumar
+asphalt_02	texture	Rob Tuytel
+barrel_03	model	Serhii Khromov
+belfast_sunset_puresky	hdri	Greg Zaal, Dimitrios Savva, Jarod Guest
+blue_metal_plate	texture	Rob Tuytel
+boulder_01	model	Rico Cilliers
+caged_hanging_light	model	Ulan Cabanilla
+cardboard_box_01	model	Rahul Chaudhary
+celandine_01	model	Rob Tuytel, Rico Cilliers
+ceramic_vase_01	model	James Ray Cock
+chemistry_set	model	Jiří Ptáček
+chinese_screen_panels	model	Kirill Sannikov
+chinese_stool	model	Kirill Sannikov
+chinese_tea_table	model	Kirill Sannikov
+classic_laptop	model	Arrangemonk
+clay_roof_tiles	texture	Amal Kumar
+clipboard	model	ProgrammerOnCoffee
+concrete_floor_worn_001	texture	Dimitrios Savva, Rico Cilliers
+concrete_panels	texture	Amal Kumar
+concrete_pavers	texture	Amal Kumar
+concrete_road_barrier	model	Amal Kumar
+concrete_tile_facade	texture	Charlotte Baglioni
+concrete_wall_006	texture	Dario Barresi, Charlotte Baglioni
+concrete_wall_008	texture	Dario Barresi, Charlotte Baglioni
+container_side	texture	Dimitrios Savva
+covered_car	model	MP
+cracked_red_ground	texture	Amal Kumar
+dandelion_01	model	Rob Tuytel, Rico Cilliers
+dead_tree_trunk	model	Rob Tuytel
+desk_lamp_arm_01	model	Yann Kervran, Kuutti Siitonen
+dining_chair_02	model	James Ray Cock
+dirty_carpet	texture	Rohit Seervi
+drawer_cabinet	model	Ulan Cabanilla
+dry_branches_medium_01	model	Rico Cilliers
+dry_ground_rocks	texture	Rob Tuytel
+exterior_aircon_unit	model	Monsta3D
+farm_soil	texture	Amal Kumar
+fern_02	model	Rob Tuytel, Rico Cilliers
+fire_hydrant	model	Gonçalo Felício
+flood_lights	model	James Ray Cock
+grass_medium_01	model	Rob Tuytel, Rico Cilliers
+grass_medium_02	model	Rico Cilliers
+gravelly_sand	texture	Dario Barresi
+hand_truck	model	Mutanzom3D
+industrial_microscope	model	Lukas Walzer
+industrial_storage_cart	model	Jule Bielitz
+island_tree_02	model	Rob Tuytel, Rico Cilliers
+jacaranda_tree	model	Rob Tuytel, Rico Cilliers
+japanese_cedar_planks	texture	Charlotte Baglioni, Rico Cilliers
+kloofendal_48d_partly_cloudy_puresky	hdri	Greg Zaal, Jarod Guest
+kloofendal_overcast_puresky	hdri	Greg Zaal
+korean_fire_extinguisher_01	model	UM JOORIN
+large_floor_tiles_02	texture	Rob Tuytel
+leafy_grass	texture	Charlotte Baglioni
+lifebuoy	model	Hank Kaamura
+metal_jerrycan	model	Sean Buckley
+metal_office_desk	model	Ulan Cabanilla
+metal_plate	texture	Rob Tuytel
+metal_stool_01	model	Ulan Cabanilla
+metal_tool_chest	model	Yann Kervran, John Hutcheson
+metal_toolbox	model	Mateusz Sadek
+metal_trash_can	model	GurJas Studios
+modern_arm_chair_01	model	Vibrant Nordic
+modern_ceiling_lamp_01	model	James Ray Cock
+modular_airduct_rectangular_01	model	James Ray Cock
+modular_chainlink_fence	model	James Ray Cock, Amal Kumar
+modular_street_seating	model	Stuart Attenborrow
+namaqualand_boulder_02	model	Greg Zaal, Rico Cilliers
+namaqualand_boulder_03	model	Jenelle van Heerden, Dario Barresi
+namaqualand_boulder_04	model	Jenelle van Heerden
+namaqualand_stones_01	model	Greg Zaal, Jenelle van Heerden
+nettle_plant	model	Rob Tuytel, Rico Cilliers
+old_military_compressor	model	Brian Speight
+old_planks_02	texture	Rob Tuytel
+old_tyre	model	MP
+old_wood_floor	texture	Guillaume Monsergent
+overhead_crane	model	Timothy3D
+painted_plaster_wall	texture	Amal Kumar
+plastered_wall_03	texture	Rob Tuytel
+plastic_crate_01	model	PierreB3D
+portable_generator	model	James Ray Cock
+portable_searchlight	model	Elijah Cragg
+portable_welding_cart	model	Georgii Gorbunov
+potted_plant_02	model	Rico Cilliers
+power_box_01	model	Rico Cilliers, Yann Kervran
+propane_tank	model	Slinc
+retro_multimeter	model	elli moeller
+river_small_rocks	texture	Rob Tuytel, Rico Cilliers
+rock_face_03	texture	Dario Barresi, Rico Cilliers
+rock_moss_set_01	model	Kless Gyzen
+rusty_metal_02	texture	Rob Tuytel
+sand_rocks_small_01	model	Rob Tuytel, Rico Cilliers
+security_camera_01	model	Alexander Otterbeck, Yann Kervran
+security_camera_02	model	Garrison Gager, Yann Kervran
+shrub_03	model	Rico Cilliers
+steel_frame_shelves_02	model	James Ray Cock
+stone_fire_pit	model	Sebastian Platen
+stony_dirt_path	texture	eye-candy.xyz
+tatami_mat	texture	Charlotte Baglioni
+tea_set_01	model	James Ray Cock, Rico Cilliers, Jurita Burger
+tree_small_02	model	Rico Cilliers
+utility_box_01	model	James Ray Cock
+vintage_radio_transceiver	model	Mateusz Sadek
+wall_clock	model	PierreB3D
+white_plaster_rough_01	texture	Rob Tuytel
+wild_rooibos_bush	model	James Ray Cock, Jenelle van Heerden
+wooden_barrels_01	model	James Ray Cock
+wooden_crate_01	model	James Ray Cock
+wooden_crate_02	model	James Ray Cock, Jurita Burger
+wooden_lantern_01	model	James Ray Cock
+wooden_military_crate	model	Prabhjinder Singh
+wooden_table_02	model	Serhii Khromov
